@@ -1,0 +1,96 @@
+[
+  {
+    "id": "ACP",
+    "description": "Advanced Composition",
+    "attributes": [
+      {
+        "code": "1CLL",
+        "description": "Advanced Composition"
+      }
+    ]
+  },
+  {
+    "id": "COMP1",
+    "description": "Composition I",
+    "attributes": [
+      {
+        "code": "1FC1",
+        "description": "Composition I"
+      }
+    ]
+  },
+  {
+    "id": "CS",
+    "description": "Cultural Studies",
+    "attributes": [
+      {
+        "code": "1NW",
+        "description": "Cultural Studies - Non-West"
+      },
+      {
+        "code": "1US",
+        "description": "Cultural Studies - US Minority"
+      },
+      {
+        "code": "1WCC",
+        "description": "Cultural Studies - Western"
+      }
+    ]
+  },
+  {
+    "id": "HUM",
+    "description": "Humanities & the Arts",
+    "attributes": [
+      {
+        "code": "1HP",
+        "description": "Humanities – Hist & Phil"
+      },
+      {
+        "code": "1LA",
+        "description": "Humanities – Lit & Arts"
+      }
+    ]
+  },
+  {
+    "id": "NAT",
+    "description": "Natural Sciences & Technology",
+    "attributes": [
+      {
+        "code": "1LS",
+        "description": "Nat Sci & Tech - Life Sciences"
+      },
+      {
+        "code": "1PS",
+        "description": "Nat Sci & Tech - Phys Sciences"
+      }
+    ]
+  },
+  {
+    "id": "QR",
+    "description": "Quantitative Reasoning",
+    "attributes": [
+      {
+        "code": "1QR1",
+        "description": "Quantitative Reasoning I"
+      },
+      {
+        "code": "1QR2",
+        "description": "Quantitative Reasoning II"
+      }
+    ]
+  },
+  {
+    "id": "SBS",
+    "description": "Social & Behavioral Sciences",
+    "attributes": [
+      {
+        "code": "1BSC",
+        "description": "Social & Beh Sci - Beh Sci"
+      },
+      {
+        "code": "1SS",
+        "description": "Social & Beh Sci - Soc Sci"
+      }
+    ]
+  }
+]

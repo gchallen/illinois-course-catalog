@@ -1,0 +1,555 @@
+[
+  {
+    "year": 2004,
+    "term": "fall",
+    "file": "courses/2004/fall.json",
+    "courses": 3616,
+    "genEdCourses": 414
+  },
+  {
+    "year": 2005,
+    "term": "spring",
+    "file": "courses/2005/spring.json",
+    "courses": 3724,
+    "genEdCourses": 426
+  },
+  {
+    "year": 2005,
+    "term": "summer",
+    "file": "courses/2005/summer.json",
+    "courses": 1159,
+    "genEdCourses": 124
+  },
+  {
+    "year": 2005,
+    "term": "fall",
+    "file": "courses/2005/fall.json",
+    "courses": 3723,
+    "genEdCourses": 444
+  },
+  {
+    "year": 2006,
+    "term": "spring",
+    "file": "courses/2006/spring.json",
+    "courses": 3778,
+    "genEdCourses": 482
+  },
+  {
+    "year": 2006,
+    "term": "summer",
+    "file": "courses/2006/summer.json",
+    "courses": 1100,
+    "genEdCourses": 119
+  },
+  {
+    "year": 2006,
+    "term": "fall",
+    "file": "courses/2006/fall.json",
+    "courses": 3745,
+    "genEdCourses": 459
+  },
+  {
+    "year": 2007,
+    "term": "spring",
+    "file": "courses/2007/spring.json",
+    "courses": 3757,
+    "genEdCourses": 495
+  },
+  {
+    "year": 2007,
+    "term": "summer",
+    "file": "courses/2007/summer.json",
+    "courses": 1102,
+    "genEdCourses": 129
+  },
+  {
+    "year": 2007,
+    "term": "fall",
+    "file": "courses/2007/fall.json",
+    "courses": 3738,
+    "genEdCourses": 447
+  },
+  {
+    "year": 2008,
+    "term": "spring",
+    "file": "courses/2008/spring.json",
+    "courses": 3815,
+    "genEdCourses": 502
+  },
+  {
+    "year": 2008,
+    "term": "summer",
+    "file": "courses/2008/summer.json",
+    "courses": 1115,
+    "genEdCourses": 140
+  },
+  {
+    "year": 2008,
+    "term": "fall",
+    "file": "courses/2008/fall.json",
+    "courses": 3852,
+    "genEdCourses": 463
+  },
+  {
+    "year": 2009,
+    "term": "spring",
+    "file": "courses/2009/spring.json",
+    "courses": 3927,
+    "genEdCourses": 479
+  },
+  {
+    "year": 2009,
+    "term": "summer",
+    "file": "courses/2009/summer.json",
+    "courses": 1101,
+    "genEdCourses": 136
+  },
+  {
+    "year": 2009,
+    "term": "fall",
+    "file": "courses/2009/fall.json",
+    "courses": 3956,
+    "genEdCourses": 488
+  },
+  {
+    "year": 2010,
+    "term": "spring",
+    "file": "courses/2010/spring.json",
+    "courses": 4056,
+    "genEdCourses": 513
+  },
+  {
+    "year": 2010,
+    "term": "summer",
+    "file": "courses/2010/summer.json",
+    "courses": 1084,
+    "genEdCourses": 124
+  },
+  {
+    "year": 2010,
+    "term": "fall",
+    "file": "courses/2010/fall.json",
+    "courses": 3976,
+    "genEdCourses": 500
+  },
+  {
+    "year": 2011,
+    "term": "spring",
+    "file": "courses/2011/spring.json",
+    "courses": 4027,
+    "genEdCourses": 486
+  },
+  {
+    "year": 2011,
+    "term": "summer",
+    "file": "courses/2011/summer.json",
+    "courses": 1073,
+    "genEdCourses": 104
+  },
+  {
+    "year": 2011,
+    "term": "fall",
+    "file": "courses/2011/fall.json",
+    "courses": 3915,
+    "genEdCourses": 499
+  },
+  {
+    "year": 2012,
+    "term": "spring",
+    "file": "courses/2012/spring.json",
+    "courses": 3970,
+    "genEdCourses": 489
+  },
+  {
+    "year": 2012,
+    "term": "summer",
+    "file": "courses/2012/summer.json",
+    "courses": 1096,
+    "genEdCourses": 114
+  },
+  {
+    "year": 2012,
+    "term": "fall",
+    "file": "courses/2012/fall.json",
+    "courses": 3941,
+    "genEdCourses": 491
+  },
+  {
+    "year": 2013,
+    "term": "spring",
+    "file": "courses/2013/spring.json",
+    "courses": 3940,
+    "genEdCourses": 498
+  },
+  {
+    "year": 2013,
+    "term": "summer",
+    "file": "courses/2013/summer.json",
+    "courses": 1103,
+    "genEdCourses": 115
+  },
+  {
+    "year": 2013,
+    "term": "fall",
+    "file": "courses/2013/fall.json",
+    "courses": 3995,
+    "genEdCourses": 471
+  },
+  {
+    "year": 2014,
+    "term": "spring",
+    "file": "courses/2014/spring.json",
+    "courses": 3980,
+    "genEdCourses": 510
+  },
+  {
+    "year": 2014,
+    "term": "summer",
+    "file": "courses/2014/summer.json",
+    "courses": 1110,
+    "genEdCourses": 127
+  },
+  {
+    "year": 2014,
+    "term": "fall",
+    "file": "courses/2014/fall.json",
+    "courses": 4003,
+    "genEdCourses": 505
+  },
+  {
+    "year": 2015,
+    "term": "winter",
+    "file": "courses/2015/winter.json",
+    "courses": 8,
+    "genEdCourses": 3
+  },
+  {
+    "year": 2015,
+    "term": "spring",
+    "file": "courses/2015/spring.json",
+    "courses": 4071,
+    "genEdCourses": 542
+  },
+  {
+    "year": 2015,
+    "term": "summer",
+    "file": "courses/2015/summer.json",
+    "courses": 1142,
+    "genEdCourses": 143
+  },
+  {
+    "year": 2015,
+    "term": "fall",
+    "file": "courses/2015/fall.json",
+    "courses": 4073,
+    "genEdCourses": 532
+  },
+  {
+    "year": 2016,
+    "term": "winter",
+    "file": "courses/2016/winter.json",
+    "courses": 21,
+    "genEdCourses": 14
+  },
+  {
+    "year": 2016,
+    "term": "spring",
+    "file": "courses/2016/spring.json",
+    "courses": 4088,
+    "genEdCourses": 542
+  },
+  {
+    "year": 2016,
+    "term": "summer",
+    "file": "courses/2016/summer.json",
+    "courses": 1109,
+    "genEdCourses": 142
+  },
+  {
+    "year": 2016,
+    "term": "fall",
+    "file": "courses/2016/fall.json",
+    "courses": 4021,
+    "genEdCourses": 516
+  },
+  {
+    "year": 2017,
+    "term": "winter",
+    "file": "courses/2017/winter.json",
+    "courses": 29,
+    "genEdCourses": 19
+  },
+  {
+    "year": 2017,
+    "term": "spring",
+    "file": "courses/2017/spring.json",
+    "courses": 4109,
+    "genEdCourses": 540
+  },
+  {
+    "year": 2017,
+    "term": "summer",
+    "file": "courses/2017/summer.json",
+    "courses": 1119,
+    "genEdCourses": 134
+  },
+  {
+    "year": 2017,
+    "term": "fall",
+    "file": "courses/2017/fall.json",
+    "courses": 4084,
+    "genEdCourses": 511
+  },
+  {
+    "year": 2018,
+    "term": "winter",
+    "file": "courses/2018/winter.json",
+    "courses": 44,
+    "genEdCourses": 30
+  },
+  {
+    "year": 2018,
+    "term": "spring",
+    "file": "courses/2018/spring.json",
+    "courses": 4089,
+    "genEdCourses": 552
+  },
+  {
+    "year": 2018,
+    "term": "summer",
+    "file": "courses/2018/summer.json",
+    "courses": 1122,
+    "genEdCourses": 149
+  },
+  {
+    "year": 2018,
+    "term": "fall",
+    "file": "courses/2018/fall.json",
+    "courses": 4138,
+    "genEdCourses": 531
+  },
+  {
+    "year": 2019,
+    "term": "winter",
+    "file": "courses/2019/winter.json",
+    "courses": 50,
+    "genEdCourses": 32
+  },
+  {
+    "year": 2019,
+    "term": "spring",
+    "file": "courses/2019/spring.json",
+    "courses": 4110,
+    "genEdCourses": 541
+  },
+  {
+    "year": 2019,
+    "term": "summer",
+    "file": "courses/2019/summer.json",
+    "courses": 1107,
+    "genEdCourses": 149
+  },
+  {
+    "year": 2019,
+    "term": "fall",
+    "file": "courses/2019/fall.json",
+    "courses": 4148,
+    "genEdCourses": 553
+  },
+  {
+    "year": 2020,
+    "term": "winter",
+    "file": "courses/2020/winter.json",
+    "courses": 59,
+    "genEdCourses": 38
+  },
+  {
+    "year": 2020,
+    "term": "spring",
+    "file": "courses/2020/spring.json",
+    "courses": 4144,
+    "genEdCourses": 560
+  },
+  {
+    "year": 2020,
+    "term": "summer",
+    "file": "courses/2020/summer.json",
+    "courses": 1154,
+    "genEdCourses": 150
+  },
+  {
+    "year": 2020,
+    "term": "fall",
+    "file": "courses/2020/fall.json",
+    "courses": 4312,
+    "genEdCourses": 572
+  },
+  {
+    "year": 2021,
+    "term": "winter",
+    "file": "courses/2021/winter.json",
+    "courses": 85,
+    "genEdCourses": 55
+  },
+  {
+    "year": 2021,
+    "term": "spring",
+    "file": "courses/2021/spring.json",
+    "courses": 4330,
+    "genEdCourses": 587
+  },
+  {
+    "year": 2021,
+    "term": "summer",
+    "file": "courses/2021/summer.json",
+    "courses": 1173,
+    "genEdCourses": 152
+  },
+  {
+    "year": 2021,
+    "term": "fall",
+    "file": "courses/2021/fall.json",
+    "courses": 4391,
+    "genEdCourses": 580
+  },
+  {
+    "year": 2022,
+    "term": "winter",
+    "file": "courses/2022/winter.json",
+    "courses": 69,
+    "genEdCourses": 44
+  },
+  {
+    "year": 2022,
+    "term": "spring",
+    "file": "courses/2022/spring.json",
+    "courses": 4407,
+    "genEdCourses": 589
+  },
+  {
+    "year": 2022,
+    "term": "summer",
+    "file": "courses/2022/summer.json",
+    "courses": 1200,
+    "genEdCourses": 144
+  },
+  {
+    "year": 2022,
+    "term": "fall",
+    "file": "courses/2022/fall.json",
+    "courses": 4501,
+    "genEdCourses": 572
+  },
+  {
+    "year": 2023,
+    "term": "winter",
+    "file": "courses/2023/winter.json",
+    "courses": 57,
+    "genEdCourses": 35
+  },
+  {
+    "year": 2023,
+    "term": "spring",
+    "file": "courses/2023/spring.json",
+    "courses": 4457,
+    "genEdCourses": 593
+  },
+  {
+    "year": 2023,
+    "term": "summer",
+    "file": "courses/2023/summer.json",
+    "courses": 1213,
+    "genEdCourses": 135
+  },
+  {
+    "year": 2023,
+    "term": "fall",
+    "file": "courses/2023/fall.json",
+    "courses": 4505,
+    "genEdCourses": 546
+  },
+  {
+    "year": 2024,
+    "term": "winter",
+    "file": "courses/2024/winter.json",
+    "courses": 55,
+    "genEdCourses": 40
+  },
+  {
+    "year": 2024,
+    "term": "spring",
+    "file": "courses/2024/spring.json",
+    "courses": 4458,
+    "genEdCourses": 556
+  },
+  {
+    "year": 2024,
+    "term": "summer",
+    "file": "courses/2024/summer.json",
+    "courses": 1187,
+    "genEdCourses": 132
+  },
+  {
+    "year": 2024,
+    "term": "fall",
+    "file": "courses/2024/fall.json",
+    "courses": 4536,
+    "genEdCourses": 558
+  },
+  {
+    "year": 2025,
+    "term": "winter",
+    "file": "courses/2025/winter.json",
+    "courses": 64,
+    "genEdCourses": 47
+  },
+  {
+    "year": 2025,
+    "term": "spring",
+    "file": "courses/2025/spring.json",
+    "courses": 4516,
+    "genEdCourses": 572
+  },
+  {
+    "year": 2025,
+    "term": "summer",
+    "file": "courses/2025/summer.json",
+    "courses": 1047,
+    "genEdCourses": 128
+  },
+  {
+    "year": 2025,
+    "term": "fall",
+    "file": "courses/2025/fall.json",
+    "courses": 4538,
+    "genEdCourses": 570
+  },
+  {
+    "year": 2026,
+    "term": "winter",
+    "file": "courses/2026/winter.json",
+    "courses": 58,
+    "genEdCourses": 43
+  },
+  {
+    "year": 2026,
+    "term": "spring",
+    "file": "courses/2026/spring.json",
+    "courses": 4510,
+    "genEdCourses": 582
+  },
+  {
+    "year": 2026,
+    "term": "summer",
+    "file": "courses/2026/summer.json",
+    "courses": 1062,
+    "genEdCourses": 136
+  },
+  {
+    "year": 2026,
+    "term": "fall",
+    "file": "courses/2026/fall.json",
+    "courses": 4452,
+    "genEdCourses": 557
+  }
+]

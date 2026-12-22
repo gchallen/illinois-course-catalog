@@ -1,0 +1,113 @@
+[
+  {
+    "code": "ATMS 120",
+    "subject": "ATMS",
+    "number": "120",
+    "title": "Severe and Hazardous Weather",
+    "description": "Most extreme manifestations of weather and climate are analyzed in terms of their physical basis and their historical, economic and human consequences. Emphasis is placed on the interplay between technological advances, the evolution of meteorology as a science, and the impacts of extreme weather (winter storms, floods, severe thunderstorms, hurricanes, El Nino). Technological advances include satellites, weather radars and profilers, and computer models used for weather prediction. Same as ESE 120.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": "Same as ESE 120.",
+    "sectionDegreeAttributes": "Physical Sciences, and Quant Reasoning II course.",
+    "classScheduleInformation": null,
+    "genEd": [
+      "1PS",
+      "1QR2"
+    ],
+    "sectionTitles": []
+  },
+  {
+    "code": "BADM 300",
+    "subject": "BADM",
+    "number": "300",
+    "title": "The Legal Environment of Bus",
+    "description": "Introduction to law and the legal system, tort law, products liability, agency law, introduction to business organizations, introduction to government regulation, securities regulation, antitrust law.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": null,
+    "sectionDegreeAttributes": null,
+    "classScheduleInformation": null,
+    "genEd": [],
+    "sectionTitles": []
+  },
+  {
+    "code": "BADM 310",
+    "subject": "BADM",
+    "number": "310",
+    "title": "Mgmt and Organizational Beh",
+    "description": "General analysis of management and organizational behavior from a systems point of view, including classical organizational theory and management, organizational behavior, and management science; environmental forces; planning, organizing, and control processes; motivation, incentives, leadership, communication, and interpersonal relations; and discussion of production and decision-making and mathematical models.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": null,
+    "sectionDegreeAttributes": null,
+    "classScheduleInformation": null,
+    "genEd": [],
+    "sectionTitles": []
+  },
+  {
+    "code": "BADM 350",
+    "subject": "BADM",
+    "number": "350",
+    "title": "IT for Networked Organizations",
+    "description": "Examines the information technology and its impact on modern organizations. Topics include: (1) IT, Internet Technologies, E-Commerce and business models, (2) organizing and modeling enterprise data, (3) Network protocol and architecture, (4) development of IT systems, and (5) IT management and organization design.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": null,
+    "sectionDegreeAttributes": null,
+    "classScheduleInformation": null,
+    "genEd": [],
+    "sectionTitles": []
+  },
+  {
+    "code": "BADM 380",
+    "subject": "BADM",
+    "number": "380",
+    "title": "International Business",
+    "description": "Introduces the field of international business and management. Examines the economic, political, and legal environments of international business. Analyzes differences in financial management, marketing, and management practices for firms doing business abroad.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": null,
+    "sectionDegreeAttributes": null,
+    "classScheduleInformation": null,
+    "genEd": [],
+    "sectionTitles": []
+  },
+  {
+    "code": "ECON 102",
+    "subject": "ECON",
+    "number": "102",
+    "title": "Microeconomic Principles",
+    "description": "Introduction to the functions of individual decision-makers, both consumers and producers, within the larger economic system. Primary emphasis on the nature and functions of product markets, the theory of the firm under varying conditions of competition and monopoly, and the role of government in prompting efficiency in the economy. Credit is not given for ECON 102 and ACE 100.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": "Credit is not given for ECON 102 and ACE 100.",
+    "sectionDegreeAttributes": "Social Sciences course.",
+    "classScheduleInformation": "Students must register for one quiz and one lecture section.",
+    "genEd": [
+      "1SS"
+    ],
+    "sectionTitles": []
+  },
+  {
+    "code": "ECON 203",
+    "subject": "ECON",
+    "number": "203",
+    "title": "Economic Statistics II",
+    "description": "Continuation of ECON 202. Builds upon point and interval estimation as well as hypothesis testing skills first introduced in ECON 202. Utilizes a practical project format to extend the student skill set to include simple and multiple linear regression and time series techniques. Prerequisite: ECON 202; one of MATH 220, MATH 221, MATH 234.",
+    "creditHours": "3 hours.",
+    "courseSectionInformation": "Prerequisite: ECON 202; one of MATH 220, MATH 221, MATH 234.",
+    "sectionDegreeAttributes": null,
+    "classScheduleInformation": "Students must register for one lab and one lecture section.",
+    "genEd": [],
+    "sectionTitles": []
+  },
+  {
+    "code": "SOC 100",
+    "subject": "SOC",
+    "number": "100",
+    "title": "Introduction to Sociology",
+    "description": "Examination of how societies grow and change; reciprocal effects of economic, political, community, familial, and scientific institutions on each other and on individual life changes; and social conflict, problems of bureaucratic growth and planned and unplanned social change.",
+    "creditHours": "4 hours.",
+    "courseSectionInformation": null,
+    "sectionDegreeAttributes": "Social Sciences course.",
+    "classScheduleInformation": "Students must register for one discussion and one lecture section.",
+    "genEd": [
+      "1SS"
+    ],
+    "sectionTitles": []
+  }
+]
