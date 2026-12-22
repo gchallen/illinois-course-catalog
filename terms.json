@@ -551,5 +551,19 @@
     "file": "courses/2026/fall.json",
     "courses": 4452,
     "genEdCourses": 557
+  },
+  {
+    "year": 2027,
+    "term": "winter",
+    "file": "courses/2027/winter.json",
+    "courses": 57,
+    "genEdCourses": 40
+  },
+  {
+    "year": 2027,
+    "term": "spring",
+    "file": "courses/2027/spring.json",
+    "courses": 4526,
+    "genEdCourses": 556
   }
 ]
