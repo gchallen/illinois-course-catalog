@@ -12,7 +12,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "AFAS 120",
@@ -27,7 +28,8 @@
     "genEd": [
       "1HP"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ANTH 103",
@@ -43,7 +45,8 @@
       "1NW",
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ANTH 180",
@@ -59,7 +62,8 @@
       "1SS",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ANTH 246",
@@ -74,7 +78,8 @@
     "genEd": [
       "1LS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ASTR 100",
@@ -89,7 +94,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ASTR 330",
@@ -102,7 +108,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ATMS 120",
@@ -118,7 +125,8 @@
       "1PS",
       "1QR2"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 275",
@@ -131,7 +139,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 300",
@@ -144,7 +153,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 310",
@@ -157,7 +167,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 320",
@@ -170,7 +181,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 380",
@@ -183,7 +195,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "CLCV 102",
@@ -196,7 +209,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": "This course is offered exclusively online with weekly assignments.",
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "CLCV 115",
@@ -212,7 +226,8 @@
       "1LA",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "CMN 210",
@@ -228,7 +243,8 @@
       "1HP",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "DANC 100",
@@ -244,7 +260,8 @@
       "1LA",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ECON 102",
@@ -259,7 +276,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ECON 103",
@@ -274,7 +292,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ECON 202",
@@ -289,7 +308,18 @@
     "genEd": [
       "1QR1"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "MATH 220",
+            "MATH 221",
+            "MATH 234"
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "ENGL 360",
@@ -304,7 +334,8 @@
     "genEd": [
       "1CLL"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 111",
@@ -319,7 +350,8 @@
     "genEd": [
       "1LS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 117",
@@ -334,7 +366,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 118",
@@ -349,7 +382,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 120",
@@ -365,7 +399,8 @@
       "1PS",
       "1QR2"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 360",
@@ -380,7 +415,20 @@
     "genEd": [
       "1CLL"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [],
+          "conditions": [
+            {
+              "kind": "composition",
+              "text": "Completion of campus Composition I general education requirement"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "GEOL 111",
@@ -395,7 +443,8 @@
     "genEd": [
       "1LS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GEOL 117",
@@ -410,7 +459,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GEOL 118",
@@ -425,7 +475,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GLBL 100",
@@ -441,7 +492,8 @@
       "1SS",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GLBL 118",
@@ -456,7 +508,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GLBL 200",
@@ -472,7 +525,8 @@
       "1QR2",
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GWS 356",
@@ -487,7 +541,8 @@
     "genEd": [
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "HIST 100",
@@ -503,7 +558,8 @@
       "1HP",
       "1NW"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "HIST 104",
@@ -519,7 +575,8 @@
       "1HP",
       "1US"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "HK 271",
@@ -534,7 +591,8 @@
     "genEd": [
       "1US"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "HK 302",
@@ -549,7 +607,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "IS 199",
@@ -564,7 +623,8 @@
     "genEd": [],
     "sectionTitles": [
       "Intro to Command Line Tools"
-    ]
+    ],
+    "prerequisites": null
   },
   {
     "code": "IS 229",
@@ -579,7 +639,8 @@
     "genEd": [
       "1QR1"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "IS 390",
@@ -594,7 +655,26 @@
     "genEd": [],
     "sectionTitles": [
       "Intro to Intellectual Property"
-    ]
+    ],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [],
+          "conditions": [
+            {
+              "kind": "standing",
+              "text": "Sophomore standing",
+              "levels": [
+                "sophomore",
+                "junior",
+                "senior",
+                "graduate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "IS 445",
@@ -607,7 +687,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "JOUR 200",
@@ -622,7 +703,8 @@
     "genEd": [
       "1CLL"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "LA 545",
@@ -635,7 +717,23 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [],
+          "conditions": [
+            {
+              "kind": "program",
+              "text": "Restricted to graduate students in Landscape Architecture",
+              "levels": [
+                "graduate"
+              ]
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "LAST 170",
@@ -651,7 +749,8 @@
       "1NW",
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "MACS 356",
@@ -666,7 +765,8 @@
     "genEd": [
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "MUS 132",
@@ -682,7 +782,8 @@
       "1LA",
       "1US"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "MUS 133",
@@ -698,7 +799,8 @@
       "1LA",
       "1NW"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "NS 120",
@@ -713,7 +815,8 @@
     "genEd": [
       "1HP"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "PHIL 110",
@@ -729,7 +832,8 @@
       "1HP",
       "1NW"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "PS 241",
@@ -745,7 +849,8 @@
       "1NW",
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "PSYC 100",
@@ -760,7 +865,8 @@
     "genEd": [
       "1BSC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "PSYC 204",
@@ -773,7 +879,18 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "PSYC 100",
+            "PSYC 103",
+            "PSYC 105"
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "PSYC 216",
@@ -786,7 +903,17 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "PSYC 100",
+            "PSYC 103"
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "PSYC 230",
@@ -801,7 +928,8 @@
     "genEd": [
       "1BSC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "REL 110",
@@ -817,7 +945,8 @@
       "1HP",
       "1NW"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "SOC 100",
@@ -832,7 +961,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "SPAN 130",
@@ -845,7 +975,23 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": "Class meetings constitute half of the credit hour requirement, the other half is met by on-line, web-based work. Spanish native speakers should enroll in SPAN 125.",
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "SPAN 102",
+            "SPAN 122"
+          ],
+          "conditions": [
+            {
+              "kind": "placement",
+              "text": "equivalent placement score"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "SPAN 142",
@@ -858,6 +1004,25 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "SPAN 130"
+          ],
+          "conditions": [
+            {
+              "kind": "equivalent",
+              "text": "equivalent course"
+            },
+            {
+              "kind": "placement",
+              "text": "placement score"
+            }
+          ]
+        }
+      ]
+    }
   }
 ]

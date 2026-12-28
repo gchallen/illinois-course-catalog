@@ -1,0 +1,13 @@
+{
+  "standing": "Class standing: freshman, sophomore, junior, senior, or graduate. `levels` lists the standings that qualify.",
+  "consent": "Approval from a person or office. `from` says whose: instructor, department, advisor, or program.",
+  "program": "Being in a particular major, minor, program, college, or curriculum. `levels` is set when a standing is also named.",
+  "audition": "An audition, portfolio review, interview, or application to the course.",
+  "placement": "A placement or proficiency exam, or a test score.",
+  "gpa": "A minimum grade point average. `minimum` holds it when stated.",
+  "composition": "Completion of the campus Composition I requirement.",
+  "coursework": "Coursework described without naming a course: a year of college literature, one course in philosophy.",
+  "experience": "Experience, knowledge, or skill gained outside a named course.",
+  "equivalent": "An unnamed equivalent of the listed courses.",
+  "other": "A requirement this taxonomy does not classify; read the text."
+}

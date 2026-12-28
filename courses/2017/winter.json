@@ -10,7 +10,31 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [],
+          "conditions": [
+            {
+              "kind": "standing",
+              "text": "Sophomore standing",
+              "levels": [
+                "sophomore",
+                "junior",
+                "senior",
+                "graduate"
+              ]
+            },
+            {
+              "kind": "consent",
+              "text": "consent of instructor",
+              "from": "instructor"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "ADV 312",
@@ -23,7 +47,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ASTR 100",
@@ -38,7 +63,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ATMS 120",
@@ -54,7 +80,8 @@
       "1PS",
       "1QR2"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 300",
@@ -67,7 +94,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 310",
@@ -80,7 +108,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 350",
@@ -93,7 +122,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 375",
@@ -106,7 +136,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "BADM 380",
@@ -119,7 +150,8 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": null,
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "CHLH 100",
@@ -134,7 +166,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "CS 199",
@@ -149,7 +182,8 @@
     "genEd": [],
     "sectionTitles": [
       "Elements of Game Design"
-    ]
+    ],
+    "prerequisites": null
   },
   {
     "code": "DANC 100",
@@ -165,7 +199,8 @@
       "1LA",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ECON 102",
@@ -180,7 +215,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ECON 103",
@@ -195,7 +231,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ECON 203",
@@ -208,7 +245,23 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": "Students must register for one lab and one lecture section.",
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "ECON 202"
+          ]
+        },
+        {
+          "courses": [
+            "MATH 220",
+            "MATH 221",
+            "MATH 234"
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "ECON 302",
@@ -221,7 +274,35 @@
     "sectionDegreeAttributes": null,
     "classScheduleInformation": "First priority for enrollment will be given to students in curricula that require this course.",
     "genEd": [],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [
+            "ECON 102"
+          ],
+          "conditions": [
+            {
+              "kind": "equivalent",
+              "text": "equivalent"
+            }
+          ]
+        },
+        {
+          "courses": [
+            "MATH 220",
+            "MATH 221",
+            "MATH 234"
+          ],
+          "conditions": [
+            {
+              "kind": "equivalent",
+              "text": "equivalent"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "ESE 118",
@@ -236,7 +317,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 120",
@@ -252,7 +334,8 @@
       "1PS",
       "1QR2"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "ESE 210",
@@ -267,7 +350,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GEOG 210",
@@ -282,7 +366,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GEOL 100",
@@ -297,7 +382,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GEOL 118",
@@ -312,7 +398,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GLBL 118",
@@ -327,7 +414,8 @@
     "genEd": [
       "1PS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "GWS 356",
@@ -342,7 +430,8 @@
     "genEd": [
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "MACS 356",
@@ -357,7 +446,8 @@
     "genEd": [
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "MUS 130",
@@ -373,7 +463,20 @@
       "1LA",
       "1WCC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": {
+      "groups": [
+        {
+          "courses": [],
+          "conditions": [
+            {
+              "kind": "program",
+              "text": "For non-music majors only"
+            }
+          ]
+        }
+      ]
+    }
   },
   {
     "code": "PS 224",
@@ -388,7 +491,8 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "PSYC 100",
@@ -403,7 +507,8 @@
     "genEd": [
       "1BSC"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   },
   {
     "code": "SOC 100",
@@ -418,6 +523,7 @@
     "genEd": [
       "1SS"
     ],
-    "sectionTitles": []
+    "sectionTitles": [],
+    "prerequisites": null
   }
 ]
